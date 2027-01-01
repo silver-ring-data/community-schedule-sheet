@@ -3,8 +3,8 @@
 메신저 대화에 흩어지던 게임 모임의 일정과 진행 현황을 Google Sheets와 Apps Script로 모은 개인 프로젝트입니다.
 편하다는 입소문이 나면서 사용자가 **2~3명에서 최대 8명**으로 늘었습니다.
 
-**[데모 시트 열기](https://docs.google.com/spreadsheets/d/1aK5D9QGM463q0A797knjIZemeRoOtgDod8E77g2Sa4w/edit)**
-(보기 전용이며, `파일 > 사본 만들기`로 복사하면 직접 값을 바꿔 볼 수 있습니다.)
+- **[데모 시트 열기](https://docs.google.com/spreadsheets/d/1aK5D9QGM463q0A797knjIZemeRoOtgDod8E77g2Sa4w/edit)**: 화면과 셀의 수식을 확인할 수 있습니다. (보기 전용)
+- **[사본 만들어 사용해 보기](https://docs.google.com/spreadsheets/d/1aK5D9QGM463q0A797knjIZemeRoOtgDod8E77g2Sa4w/copy)**: 드롭다운과 검색을 직접 바꿔 볼 수 있습니다. (Google 로그인 필요)
 
 > 게임 업데이트로 외부 페이지를 읽던 기능이 동작하지 않아 현재는 사용하지 않습니다.
 > 데모는 운영하던 시트의 화면과 수식을 옮긴 것이며, 이름과 일정은 모두 예시입니다.
